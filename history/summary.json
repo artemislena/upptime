@@ -587,11 +587,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mail.artemislena.eu.ico",
     "slug": "mailcow-web",
     "status": "down",
-    "uptime": "98.86%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "57.08%",
-    "uptimeMonth": "82.90%",
-    "uptimeYear": "94.95%",
+    "uptime": "98.85%",
+    "uptimeDay": "95.34%",
+    "uptimeWeek": "56.48%",
+    "uptimeMonth": "82.76%",
+    "uptimeYear": "94.94%",
     "time": 1167,
     "timeDay": 0,
     "timeWeek": 938,
@@ -678,7 +678,7 @@
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 328,
-      "2026-12-01": 6
+      "2026-12-01": 67
     }
   },
   {
@@ -938,10 +938,10 @@
     "slug": "jitsi",
     "status": "down",
     "uptime": "99.36%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "57.22%",
-    "uptimeMonth": "82.96%",
-    "uptimeYear": "98.53%",
+    "uptimeDay": "95.65%",
+    "uptimeWeek": "56.61%",
+    "uptimeMonth": "82.82%",
+    "uptimeYear": "98.52%",
     "time": 639,
     "timeDay": 0,
     "timeWeek": 643,
@@ -961,7 +961,7 @@
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 319,
-      "2026-12-01": 1
+      "2026-12-01": 63
     }
   },
   {
