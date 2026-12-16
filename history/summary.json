@@ -563,16 +563,16 @@
     "url": "https://mail.artemislena.eu",
     "icon": "https://icons.duckduckgo.com/ip3/mail.artemislena.eu.ico",
     "slug": "mailcow-web",
-    "status": "down",
-    "uptime": "98.73%",
-    "uptimeDay": "98.63%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "77.08%",
-    "uptimeYear": "94.48%",
+    "status": "up",
+    "uptime": "98.71%",
+    "uptimeDay": "80.07%",
+    "uptimeWeek": "97.15%",
+    "uptimeMonth": "77.10%",
+    "uptimeYear": "94.43%",
     "time": 1169,
-    "timeDay": 849,
-    "timeWeek": 868,
-    "timeMonth": 848,
+    "timeDay": 972,
+    "timeWeek": 900,
+    "timeMonth": 857,
     "timeYear": 1187,
     "dailyMinutesDown": {
       "2025-12-18": 126,
@@ -649,7 +649,7 @@
       "2026-12-03": 1183,
       "2026-12-02": 1440,
       "2026-12-01": 753,
-      "2026-12-16": 20
+      "2026-12-16": 287
     }
   },
   {
@@ -658,11 +658,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mailcow-smtp",
     "status": "down",
-    "uptime": "98.96%",
+    "uptime": "98.95%",
     "uptimeDay": "74.37%",
-    "uptimeWeek": "93.75%",
-    "uptimeMonth": "84.76%",
-    "uptimeYear": "95.47%",
+    "uptimeWeek": "91.05%",
+    "uptimeMonth": "84.13%",
+    "uptimeYear": "95.42%",
     "time": 152,
     "timeDay": 170,
     "timeWeek": 160,
@@ -746,7 +746,7 @@
       "2026-12-09": 335,
       "2026-12-13": 121,
       "2026-12-15": 493,
-      "2026-12-16": 16
+      "2026-12-16": 288
     }
   },
   {
@@ -906,16 +906,16 @@
     "url": "https://jitsi.artemislena.eu",
     "icon": "https://icons.duckduckgo.com/ip3/jitsi.artemislena.eu.ico",
     "slug": "jitsi",
-    "status": "down",
-    "uptime": "99.20%",
-    "uptimeDay": "99.24%",
-    "uptimeWeek": "99.89%",
+    "status": "up",
+    "uptime": "99.19%",
+    "uptimeDay": "80.41%",
+    "uptimeWeek": "97.20%",
     "uptimeMonth": "77.15%",
-    "uptimeYear": "97.89%",
-    "time": 638,
-    "timeDay": 651,
-    "timeWeek": 581,
-    "timeMonth": 580,
+    "uptimeYear": "97.83%",
+    "time": 639,
+    "timeDay": 681,
+    "timeWeek": 599,
+    "timeMonth": 584,
     "timeYear": 651,
     "dailyMinutesDown": {
       "2025-12-22": 16,
@@ -934,7 +934,7 @@
       "2026-12-03": 1187,
       "2026-12-02": 1440,
       "2026-12-01": 748,
-      "2026-12-16": 11
+      "2026-12-16": 282
     }
   },
   {
