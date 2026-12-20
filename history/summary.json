@@ -638,10 +638,10 @@
     "url": "mail.artemislena.eu",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mailcow-smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "98.91%",
-    "uptimeDay": "63.18%",
-    "uptimeWeek": "81.15%",
+    "uptimeDay": "63.12%",
+    "uptimeWeek": "81.14%",
     "uptimeMonth": "81.58%",
     "uptimeYear": "95.24%",
     "time": 152,
@@ -728,7 +728,7 @@
       "2026-12-16": 737,
       "2026-12-19": 108,
       "2026-12-18": 31,
-      "2026-12-20": 530
+      "2026-12-20": 531
     }
   },
   {
