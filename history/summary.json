@@ -16,7 +16,6 @@
     "timeMonth": 530,
     "timeYear": 654,
     "dailyMinutesDown": {
-      "2025-12-20": 231,
       "2025-12-22": 78,
       "2025-12-23": 42,
       "2025-12-24": 181,
@@ -68,7 +67,6 @@
     "timeMonth": 591,
     "timeYear": 655,
     "dailyMinutesDown": {
-      "2025-12-20": 231,
       "2025-12-22": 58,
       "2025-12-23": 42,
       "2025-12-24": 181,
@@ -119,7 +117,6 @@
     "timeMonth": 140,
     "timeYear": 141,
     "dailyMinutesDown": {
-      "2025-12-20": 228,
       "2025-12-22": 58,
       "2025-12-23": 40,
       "2025-12-24": 180,
@@ -170,7 +167,6 @@
     "timeMonth": 1048,
     "timeYear": 1171,
     "dailyMinutesDown": {
-      "2025-12-20": 227,
       "2025-12-22": 58,
       "2025-12-23": 61,
       "2025-12-24": 179,
@@ -234,9 +230,8 @@
     "timeDay": 743,
     "timeWeek": 1003,
     "timeMonth": 951,
-    "timeYear": 754,
+    "timeYear": 755,
     "dailyMinutesDown": {
-      "2025-12-20": 227,
       "2025-12-22": 58,
       "2025-12-23": 40,
       "2025-12-24": 179,
@@ -299,7 +294,6 @@
     "timeMonth": 410,
     "timeYear": 415,
     "dailyMinutesDown": {
-      "2025-12-20": 227,
       "2025-12-22": 58,
       "2025-12-23": 40,
       "2025-12-24": 179,
@@ -349,7 +343,6 @@
     "timeMonth": 512,
     "timeYear": 604,
     "dailyMinutesDown": {
-      "2025-12-20": 237,
       "2025-12-22": 58,
       "2025-12-23": 39,
       "2025-12-24": 179,
@@ -387,19 +380,18 @@
     "url": "https://imgur.artemislena.eu",
     "icon": "https://icons.duckduckgo.com/ip3/imgur.artemislena.eu.ico",
     "slug": "rimgo",
-    "status": "down",
-    "uptime": "98.16%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.05%",
-    "time": 1217,
-    "timeDay": 446,
-    "timeWeek": 515,
-    "timeMonth": 490,
-    "timeYear": 971,
+    "status": "up",
+    "uptime": "98.15%",
+    "uptimeDay": "90.33%",
+    "uptimeWeek": "98.62%",
+    "uptimeMonth": "99.68%",
+    "uptimeYear": "98.02%",
+    "time": 1216,
+    "timeDay": 595,
+    "timeWeek": 544,
+    "timeMonth": 498,
+    "timeYear": 972,
     "dailyMinutesDown": {
-      "2025-12-20": 247,
       "2025-12-21": 84,
       "2025-12-22": 62,
       "2025-12-23": 39,
@@ -433,7 +425,8 @@
       "2026-07-04": 1440,
       "2026-07-03": 616,
       "2026-10-20": 167,
-      "2026-12-19": 1
+      "2026-12-20": 3,
+      "2026-12-19": 137
     }
   },
   {
@@ -451,9 +444,8 @@
     "timeDay": 369,
     "timeWeek": 495,
     "timeMonth": 492,
-    "timeYear": 577,
+    "timeYear": 578,
     "dailyMinutesDown": {
-      "2025-12-20": 238,
       "2025-12-22": 46,
       "2025-12-23": 39,
       "2025-12-24": 178,
@@ -510,7 +502,6 @@
     "timeMonth": 485,
     "timeYear": 541,
     "dailyMinutesDown": {
-      "2025-12-20": 225,
       "2025-12-22": 45,
       "2025-12-23": 39,
       "2025-12-24": 178,
@@ -555,7 +546,7 @@
     "slug": "mailcow-web",
     "status": "up",
     "uptime": "98.71%",
-    "uptimeDay": "90.08%",
+    "uptimeDay": "92.76%",
     "uptimeWeek": "95.74%",
     "uptimeMonth": "79.81%",
     "uptimeYear": "94.43%",
@@ -563,9 +554,8 @@
     "timeDay": 962,
     "timeWeek": 933,
     "timeMonth": 873,
-    "timeYear": 1190,
+    "timeYear": 1191,
     "dailyMinutesDown": {
-      "2025-12-20": 224,
       "2025-12-22": 177,
       "2025-12-23": 106,
       "2025-12-24": 177,
@@ -650,7 +640,7 @@
     "slug": "mailcow-smtp",
     "status": "up",
     "uptime": "98.93%",
-    "uptimeDay": "90.36%",
+    "uptimeDay": "92.76%",
     "uptimeWeek": "85.21%",
     "uptimeMonth": "82.79%",
     "uptimeYear": "95.34%",
@@ -658,9 +648,8 @@
     "timeDay": 133,
     "timeWeek": 162,
     "timeMonth": 158,
-    "timeYear": 152,
+    "timeYear": 153,
     "dailyMinutesDown": {
-      "2025-12-20": 222,
       "2025-12-22": 175,
       "2025-12-23": 103,
       "2025-12-24": 176,
@@ -779,7 +768,6 @@
     "timeMonth": 543,
     "timeYear": 549,
     "dailyMinutesDown": {
-      "2025-12-20": 234,
       "2025-12-22": 44,
       "2025-12-24": 176,
       "2025-12-28": 19,
@@ -943,9 +931,8 @@
     "timeDay": 473,
     "timeWeek": 626,
     "timeMonth": 611,
-    "timeYear": 620,
+    "timeYear": 621,
     "dailyMinutesDown": {
-      "2025-12-20": 221,
       "2025-12-22": 44,
       "2025-12-24": 176,
       "2025-12-28": 18,
@@ -995,7 +982,6 @@
     "timeMonth": 144,
     "timeYear": 144,
     "dailyMinutesDown": {
-      "2025-12-20": 209,
       "2025-12-22": 42,
       "2025-12-24": 174,
       "2025-12-28": 17,
@@ -1042,7 +1028,6 @@
     "timeMonth": 508,
     "timeYear": 498,
     "dailyMinutesDown": {
-      "2025-12-20": 209,
       "2025-12-22": 42,
       "2025-12-24": 174,
       "2025-12-28": 17,
