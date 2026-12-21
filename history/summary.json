@@ -13,7 +13,7 @@
     "time": 669,
     "timeDay": 568,
     "timeWeek": 536,
-    "timeMonth": 536,
+    "timeMonth": 537,
     "timeYear": 655,
     "dailyMinutesDown": {
       "2025-12-22": 78,
@@ -64,7 +64,7 @@
     "time": 666,
     "timeDay": 693,
     "timeWeek": 578,
-    "timeMonth": 597,
+    "timeMonth": 600,
     "timeYear": 656,
     "dailyMinutesDown": {
       "2025-12-22": 58,
@@ -114,7 +114,7 @@
     "time": 142,
     "timeDay": 186,
     "timeWeek": 158,
-    "timeMonth": 143,
+    "timeMonth": 144,
     "timeYear": 142,
     "dailyMinutesDown": {
       "2025-12-22": 58,
@@ -164,7 +164,7 @@
     "time": 1198,
     "timeDay": 1285,
     "timeWeek": 1233,
-    "timeMonth": 1085,
+    "timeMonth": 1086,
     "timeYear": 1172,
     "dailyMinutesDown": {
       "2025-12-22": 58,
@@ -229,7 +229,7 @@
     "time": 707,
     "timeDay": 1967,
     "timeWeek": 1147,
-    "timeMonth": 990,
+    "timeMonth": 992,
     "timeYear": 760,
     "dailyMinutesDown": {
       "2025-12-22": 58,
@@ -340,7 +340,7 @@
     "time": 602,
     "timeDay": 682,
     "timeWeek": 567,
-    "timeMonth": 517,
+    "timeMonth": 520,
     "timeYear": 605,
     "dailyMinutesDown": {
       "2025-12-22": 58,
@@ -389,7 +389,7 @@
     "time": 1217,
     "timeDay": 596,
     "timeWeek": 633,
-    "timeMonth": 525,
+    "timeMonth": 527,
     "timeYear": 971,
     "dailyMinutesDown": {
       "2025-12-22": 62,
@@ -498,7 +498,7 @@
     "time": 547,
     "timeDay": 592,
     "timeWeek": 531,
-    "timeMonth": 491,
+    "timeMonth": 493,
     "timeYear": 541,
     "dailyMinutesDown": {
       "2025-12-22": 45,
@@ -552,7 +552,7 @@
     "time": 1160,
     "timeDay": 1065,
     "timeWeek": 973,
-    "timeMonth": 886,
+    "timeMonth": 890,
     "timeYear": 1192,
     "dailyMinutesDown": {
       "2025-12-22": 177,
@@ -637,16 +637,16 @@
     "url": "mail.artemislena.eu",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mailcow-smtp",
-    "status": "down",
-    "uptime": "98.89%",
-    "uptimeDay": "36.72%",
-    "uptimeWeek": "76.64%",
-    "uptimeMonth": "81.34%",
-    "uptimeYear": "95.19%",
+    "status": "up",
+    "uptime": "98.88%",
+    "uptimeDay": "36.78%",
+    "uptimeWeek": "73.65%",
+    "uptimeMonth": "80.65%",
+    "uptimeYear": "95.13%",
     "time": 152,
-    "timeDay": 165,
-    "timeWeek": 161,
-    "timeMonth": 158,
+    "timeDay": 167,
+    "timeWeek": 163,
+    "timeMonth": 159,
     "timeYear": 153,
     "dailyMinutesDown": {
       "2025-12-22": 175,
@@ -728,7 +728,7 @@
       "2026-12-19": 108,
       "2026-12-18": 31,
       "2026-12-20": 823,
-      "2026-12-21": 162
+      "2026-12-21": 463
     }
   },
   {
@@ -766,7 +766,7 @@
     "time": 550,
     "timeDay": 628,
     "timeWeek": 642,
-    "timeMonth": 549,
+    "timeMonth": 553,
     "timeYear": 550,
     "dailyMinutesDown": {
       "2025-12-22": 44,
@@ -823,7 +823,7 @@
     "time": 559,
     "timeDay": 863,
     "timeWeek": 684,
-    "timeMonth": 656,
+    "timeMonth": 655,
     "timeYear": 560,
     "dailyMinutesDown": {
       "2026-06-23": 694,
@@ -895,7 +895,7 @@
     "time": 639,
     "timeDay": 749,
     "timeWeek": 613,
-    "timeMonth": 593,
+    "timeMonth": 591,
     "timeYear": 650,
     "dailyMinutesDown": {
       "2025-12-22": 16,
@@ -931,7 +931,7 @@
     "time": 613,
     "timeDay": 858,
     "timeWeek": 683,
-    "timeMonth": 628,
+    "timeMonth": 631,
     "timeYear": 623,
     "dailyMinutesDown": {
       "2025-12-22": 44,
@@ -980,7 +980,7 @@
     "time": 145,
     "timeDay": 393,
     "timeWeek": 185,
-    "timeMonth": 153,
+    "timeMonth": 154,
     "timeYear": 144,
     "dailyMinutesDown": {
       "2025-12-22": 42,
@@ -1026,7 +1026,7 @@
     "time": 511,
     "timeDay": 651,
     "timeWeek": 529,
-    "timeMonth": 520,
+    "timeMonth": 523,
     "timeYear": 500,
     "dailyMinutesDown": {
       "2025-12-22": 42,
