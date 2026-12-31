@@ -506,7 +506,7 @@
     "timeDay": 965,
     "timeWeek": 965,
     "timeMonth": 931,
-    "timeYear": 1178,
+    "timeYear": 1172,
     "dailyMinutesDown": {
       "2026-01-01": 816,
       "2026-01-02": 16,
@@ -585,10 +585,10 @@
     "url": "mail.artemislena.eu",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mailcow-smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "98.84%",
-    "uptimeDay": "27.17%",
-    "uptimeWeek": "89.13%",
+    "uptimeDay": "81.12%",
+    "uptimeWeek": "89.12%",
     "uptimeMonth": "83.79%",
     "uptimeYear": "94.95%",
     "time": 152,
@@ -673,7 +673,8 @@
       "2026-12-20": 823,
       "2026-12-21": 463,
       "2026-12-22": 394,
-      "2026-12-30": 1096
+      "2026-12-30": 1096,
+      "2026-12-31": 1
     }
   },
   {
