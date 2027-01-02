@@ -490,7 +490,7 @@
     "uptime": "98.72%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "93.56%",
+    "uptimeMonth": "94.97%",
     "uptimeYear": "94.73%",
     "time": 1176,
     "timeDay": 874,
@@ -573,11 +573,11 @@
     "url": "mail.artemislena.eu",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mailcow-smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "98.81%",
-    "uptimeDay": "67.73%",
-    "uptimeWeek": "81.25%",
-    "uptimeMonth": "82.57%",
+    "uptimeDay": "80.86%",
+    "uptimeWeek": "81.24%",
+    "uptimeMonth": "83.98%",
     "uptimeYear": "94.95%",
     "time": 153,
     "timeDay": 163,
@@ -661,7 +661,8 @@
       "2026-12-22": 394,
       "2026-12-30": 1096,
       "2026-12-31": 329,
-      "2027-01-01": 465
+      "2027-01-01": 465,
+      "2027-01-02": 1
     }
   },
   {
@@ -819,7 +820,7 @@
     "uptime": "99.20%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "93.89%",
+    "uptimeMonth": "95.30%",
     "uptimeYear": "97.84%",
     "time": 639,
     "timeDay": 636,
